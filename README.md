@@ -42,59 +42,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Paycom Compensation Budgeting](https://paycom.com)**  
-
-  Unified payroll and HRIS compensation budgeting module automating merit guidelines, department budget pools, manager approval chains, and direct payroll updates.
-
-
-
-- **[Pave](https://pave.com)**  
-
-  Real-time compensation planning, merit cycle budgeting, and market benchmarking platform connecting live HRIS data with manager review workflows and total rewards portals.
-
-
-
-- **[Carta Total Compensation](https://carta.com)**  
-
-  Integrated salary and equity planning platform enabling finance and People teams to model headcount budgets, geo-adjusted bands, and equity pool burn alongside cap tables.
-
-
-
-- **[ChartHop](https://charthop.com)**  
-
-  People operations and headcount planning platform uniting org-chart scenario modeling, merit cycle budgeting, department rollups, and pay-equity analytics.
-
-
-
-- **[beqom](https://beqom.com)**  
-
-  Enterprise total compensation and performance management cloud handling complex global salary budgets, merit matrices, variable bonuses, and sales incentives.
-
-
-
-- **[Payscale (Payfactors & MarketPay)](https://payscale.com)**  
-
-  Enterprise compensation management and job-pricing suite combining market benchmark data with salary structure costing and merit budget modeling.
-
-
-
-- **[CompTrak](https://comptrak.com)**  
-
-  Enterprise compensation planning software streamlining base salary budgets, short- and long-term incentive pools, multi-currency rollups, and total rewards statements.
-
-
-
-- **[Decusoft Compose](https://decusoft.com)**  
-
-  Configurable enterprise compensation planning platform managing merit increases, bonus pool distributions, equity allocations, and budget guardrail enforcement.
-
-
-
-- **[Figures](https://figures.hr)**  
-
-  European-focused real-time compensation benchmarking, salary band budgeting, and EU Pay Transparency Directive compliance platform.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Paycom Compensation Budgeting](https://paycom.com)** | Unified payroll and HRIS compensation budgeting module automating merit guidelines, department budget pools, manager approval chains, and direct payroll updates. | ~$12–$18 PEPM (payroll-only) / ~$25–$35 PEPM (full HCM) + ~30–35% setup fee | No free tier or self-serve trial; live product demos upon request | ~$8B–$13B+ market cap (NYSE: PAYC); ~$1.8B+ annual revenue |
+| **[Carta Total Compensation](https://carta.com)** | Integrated salary and equity planning platform enabling finance and People teams to model headcount budgets, geo-adjusted bands, and equity pool burn alongside cap tables. | Custom quote (add-on to paid plans; median overall Carta spend ~$14,000–$15,500/yr) | **Carta Launch** free forever for <25 stakeholders & ≤$1M raised (cap table only; Total Comp requires paid tier) | $7.4B valuation; ~$400M+ est. ARR |
+| **[Pave](https://pave.com)** | Real-time compensation planning, merit cycle budgeting, and market benchmarking platform connecting live HRIS data with manager review workflows and total rewards portals. | ~$8–$20 PEPM (billed annually) | **Market Data Lite** free forever for 1–200 employees (US base/equity benchmarks) | $1.6B valuation (Series C) |
+| **[beqom](https://beqom.com)** | Enterprise total compensation and performance management cloud handling complex global salary budgets, merit matrices, variable bonuses, and sales incentives. | ~$50,000+/yr (CHF 50,000+) | No free tier or self-serve trial; guided demos upon request | ~$46.1M est. ARR ($335M–$360M total funding) |
+| **[Payscale (Payfactors & MarketPay)](https://payscale.com)** | Enterprise compensation management and job-pricing suite combining market benchmark data with salary structure costing and merit budget modeling. | ~$20/user/month (plus $1,000–$10,000+ implementation) | No full-suite free trial; limited-scope product tours & free individual salary reports | $325M+ valuation (2019 PE acquisition, prior to Payfactors merger) |
+| **[ChartHop](https://charthop.com)** | People operations and headcount planning platform uniting org-chart scenario modeling, merit cycle budgeting, department rollups, and pay-equity analytics. | ~$2–$5 PEPM (Basic) / ~$8 PEPM first core module + ~$4 PEPM add-ons ($9,000/yr min) | 14-day free trial (no permanent free tier) | ~$260M–$335M valuation; ~$6.5M–$8.5M+ est. ARR |
+| **[Decusoft Compose](https://decusoft.com)** | Configurable enterprise compensation planning platform managing merit increases, bonus pool distributions, equity allocations, and budget guardrail enforcement. | ~$10/user/month (est. starting subscription) | No free tier or self-serve trial; tailored demos upon request | $23.4M total funding (privately held, founded 2002) |
+| **[Figures](https://figures.hr)** | European-focused real-time compensation benchmarking, salary band budgeting, and EU Pay Transparency Directive compliance platform. | ~€4,000/year (~$4,300/yr) | No free tier or public trial; customized demo upon request | ~$8M–$14M est. valuation; ~$2.2M–$3.4M est. ARR |
+| **[CompTrak](https://comptrak.com)** | Enterprise compensation planning software streamlining base salary budgets, short- and long-term incentive pools, multi-currency rollups, and total rewards statements. | ~$500/month (est. baseline) | No free tier or self-serve trial; live demos upon request | Undisclosed (acquired by HRSoft in June 2023) |
 
 
 
